@@ -10,6 +10,8 @@ Not verified yet:
 
 - Enabling the arm from `moveit_real.launch.py` alone, without enabling it in UFactory Studio first.
 - PS4 controller over Bluetooth (needs a USB Bluetooth dongle).
+- [Recording](recording.md) on the robot: the commands were tested in the `amiga-ros` image with a test video in place of the OAK-D (record, stop, `ros2 bag info`, mp4 with all frames). Not yet with the real camera: the topic, the frame rate and the size per minute.
+- The monitor connection on the Orin (DisplayPort over USB-C, see [Hardware](hardware.md)): taken from Seeed's specs, not checked on this robot.
 
 ## Open items
 
