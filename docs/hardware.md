@@ -17,6 +17,8 @@
 
 Everything runs on the Amiga batteries and starts when both battery keys are turned ON. See [Power and charging](power.md).
 
+Monitor, keyboard and mouse on the Orin: the reComputer Robotics J401 has no HDMI port. Its only display output is DisplayPort over USB-C, so a monitor needs a USB-C to HDMI or DisplayPort adapter (or a monitor with a USB-C input). Keyboard and mouse go in its USB-A ports. Source: [Seeed](https://wiki.seeedstudio.com/recomputer_robotics_j401_getting_started/).
+
 ## Arm box
 
 The wooden arm box sits on the Amiga rail. On top: the Lite 6. On the side: the Orin (black finned box), the Portenta board and the arm e-stop (cuts arm power only).

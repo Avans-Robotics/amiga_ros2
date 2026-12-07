@@ -14,6 +14,8 @@ ros2 launch depthai_ros_driver camera.launch.py
 
 Images are published under `/oak/...`. List them with `ros2 topic list | grep oak`.
 
+To record video, see [Recording](recording.md).
+
 ## Viewing in RViz
 
 Over RDP, in a second container terminal: `rviz2`. Then **Add**, tab **By topic**, pick the Image under `/oak/rgb/...`.

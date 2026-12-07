@@ -26,6 +26,7 @@ Safety first: someone at the Amiga e-stop (red button above the pendant) wheneve
 | [Driving](docs/driving.md) | Gamepad teleop and the pendant |
 | [Arm with MoveIt](docs/arm-moveit.md) | Moving the Lite 6 from RViz |
 | [Camera](docs/camera.md) | OAK-D images in ROS |
+| [Recording](docs/recording.md) | Record camera video, copy it off the robot, convert it to mp4 |
 | [Docker](docs/docker.md) | The container: entering it, updating, rebuilding |
 | [Installation](docs/install.md) | Setting up the Orin from scratch |
 | [Troubleshooting](docs/troubleshooting.md) | Common problems and fixes |

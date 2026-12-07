@@ -9,3 +9,6 @@ log/
 
 # python
 __pycache__/
+
+# camera recordings (docs/recording.md)
+src/recordings/
